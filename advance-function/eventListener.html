@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event - Listener in Javascript</title>
+</head>
+<body>
+  <h1>Event Listener in Javascript</h1>
+  <p>Here we are going to learn about the event listener in javascript</p>
+  <button id="my-btn">Click Me!</button>
+
+  <script>
+    let btn = document.querySelector("#my-btn");
+    btn.addEventListener("click", event = () =>{
+      console.log("button is clicked");
+    });
+    let printDate = () => console.log(new Date());
+    btn.addEventListener('click', printDate);
+    btn.removeEventListener('click', event);
+  </script>
+
+</body>
+</html>

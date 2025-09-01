@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>setTimeout - Function</title>
+</head>
+<body>
+  <h1>setTimeout function</h1>
+  <p>Here we are exploring the setTimeout function</p>
+  <script>
+    function hello(){
+      console.log("hello world");
+    }
+    setTimeout(function(){
+      console.log("wake up");
+    },2000);
+
+    setTimeout(()=>console.log(4*4), 2000);
+    let timerId = setTimeout(hello, 2000);
+    console.log(`this is the timerid:  ${timerId}`);
+    clearTimeout(timerId);
+  </script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practice of advanced of function in js</title>
+  <style>
+    .btn{
+      height: 30px;
+      width: 100px;
+      background-color: rgb(31, 226, 31);
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      color: white;
+      font-size: 15px;
+    }
+    .double{
+      height: 60px;
+      width: 200px;
+      font-size: 30px;
+    }
+  </style>
+</head>
+<body>
+  <h1>This is the practice file of advanced function in the javascript</h1>
+  <button class="btn" >click me!
+  </button>
+    <script>
+      //task 1
+      let multiply = (num1, num2) => num1*num2;
+      console.log(multiply(3, 4));
+
+      // task 2
+
+      let greetings = () => console.log("good morning!");
+      let runTwice = greet => {
+        greet();
+        greet();
+      }
+      runTwice(greetings);
+
+      //task 3
+      let btn = document.querySelector(".btn");
+      function double(){
+        btn.classList.add('double');
+      }
+
+      //task 4
+      btn.addEventListener("click", event=>{
+      setTimeout(double, 2000);
+      });
+
+      //task 5
+
+      let arr = [3,2,3,2,3];
+      sum = 0;
+      arr.forEach(num => sum = sum+num);
+      //task 6
+      let squares = arr.map(num => num*num);
+      console.log(squares);
+    </script>
+
+</body>
+</html>

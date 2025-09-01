@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Filter array method</title>
+</head>
+<body>
+  <h1>Filter array method</h1>
+  <p>Here we are going to use the most used filter array method</p>
+  <p>used to create the subset  array from the old array</p>
+  <p>it always returns true or false, if it returns true that numer willbe added to the subset array and if it returns false then the number will not be added in the subset array</p>
+
+  <script>
+    let arr = [1,2,3,4,5,6,7,8,9];
+    // let odds = arr.filter((num, index)=>{
+    //   if(num%2==1){
+    //     return true;
+    //   }
+    //   else {
+    //   return false;
+    //   }
+    // });
+
+    // let newOdds = arr.filter((num, index) => {
+    //   return num % 2 === 1;
+    // });
+
+    //simplest form
+        let newOdds = arr.filter((num, index) =>num % 2 === 1);
+    console.log(newOdds);
+  </script>
+</body>
+</html>

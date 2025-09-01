@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>setInterval Function</title>
+</head>
+<body>
+  <h1>setInterval Function</h1>
+  <p>Here we are going to learn about the setInterval function</p>
+  <script>
+    let alarm = () => console.log(`ring alaram, time to wake up: ${new Date()}`);
+    let intervalId = setInterval(alarm, 1000);
+    // clearInterval(intervalId);
+   setTimeout(()=>clearInterval(intervalId), 5000);
+ </script>
+</body>
+</html>

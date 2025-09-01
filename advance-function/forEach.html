@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Each loop in javascript</title>
+</head>
+<body>
+  <h1>foreach</h1>
+  <p>Here we are going to learn about the foreach loop</p>
+  <script>
+    let arr = [4,5,3,2,4];
+    //old style for loop
+    for(let i = 0 ; i<arr.length; i++){
+      console.log(arr[i]);
+    }
+
+    //using the for loop
+    //one fault of this is that we can not use the break inside the foreach loop like for loop, so if we want to break the loop in the middle of the somewhere then we need to use for loop not foreach loop
+    // return keyword works like a continue here
+
+    arr.forEach((num)=>console.log(num));
+  </script>
+</body>
+</html>
