@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guard Operator</title>
+</head>
+<body>
+  <h1>Guard Operator or fallback operator or || </h1>
+
+  <pre>
+    Both || and && are guard operators.
+
+    Their difference:
+
+    || → finds the first truthy (good for defaults).
+
+    && → finds the first falsy (good for guarding execution).
+  </pre>
+
+  <h2>coercion in JavaScript</h2>
+  <p>In JavaScript, coercion refers to the automatic or implicit conversion of values from one data type to another. This can happen in various situations, such as when using operators or comparing values. Coercion can be either explicit (when you manually convert a value) or implicit (when JavaScript automatically converts a value).</p>
+  <h3>Example of coercion using || operator</h3>
+  <script>
+
+  let age = 45;
+  let finalAge = age || 20; // finalAge will be 45 because age is truthy
+  // || will return the first truthy value or the last value if all are falsy
+  
+  let money = null;
+  let finalMoney = money && 100; // finalMoney will be null because money is falsy
+
+  //&& will return the first falsy value or the last value if all are truthy
+
+    let userColor = null;
+    let defaultColor = 'blue';
+    let currentColor = userColor || defaultColor;
+    console.log(currentColor); // Output: 'blue'
+    //In this example, userColor is null (a falsy value), so currentColor is assigned the value of defaultColor ('blue').
+
+    // Another example with a non-null userColor
+    userColor = 'red';
+    currentColor = userColor || defaultColor;
+    console.log(currentColor); // Output: 'red'
+    //Here, userColor is 'red' (a truthy value), so currentColor is assigned the value of userColor.
+    //Another example with boolean values
+    Boolean("")     // false
+    Boolean("Hi")   // true
+    Boolean(0)      // false
+    Boolean(123)    // true
+
+    if ("Hi") { 
+      console.log('"Hi" is truthy');
+     } // "Hi" is truthy, coerced → true
+
+  </script>
+</body>
+</html>

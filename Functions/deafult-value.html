@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Function- Default parameter</title>
+</head>
+<body>
+  <h2>In case of default parameter</h2>
+  <script>
+    function greet(name = "guest"){
+      alert(`Hello ${name}, Welcome to the JavaScript world!`);
+    }
+    greet("jenny");
+    greet(); // here if i dont give any argument it will take default value "guest"
+  </script>
+</body>
+</html>

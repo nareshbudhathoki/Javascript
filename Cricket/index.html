@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cricket Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header section starts from here -->
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Game</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!-- Main section starts from here -->
+  <h1>Bat Ball Stump</h1>
+  <button class="press-btn" onclick=
+  "
+    let resultMsg;
+    let computerChoice = generateComputerChoice();
+    resultMsg = getResult('Bat', computerChoice);
+    showResult('Bat', computerChoice, resultMsg);
+    updateScore();
+  "
+  >Bat</button>
+
+  <button class="press-btn" onclick=
+  "
+    computerChoice =  generateComputerChoice();
+    resultMsg = getResult('Ball', computerChoice);
+    showResult('Ball', computerChoice, resultMsg);
+    updateScore();
+  "
+  >Ball</button>
+
+  <button class="press-btn" onclick=
+  "
+    computerChoice = generateComputerChoice();
+    resultMsg = getResult('Stump', computerChoice);
+    showResult('Stump', computerChoice, resultMsg);
+    updateScore();
+  "
+  >Stump</button>
+<div class="result-box">Result:
+  <p class="user-choice"></p>
+  <p class="computer-choice"></p>
+  <p class="result"></p>
+</div>
+
+<h2 class="score-heading">Score Board</h2>
+<div class="score-board">
+  <p class="total-count">Total: 0</p>
+  <p class="win-count">Won: 0</p>
+  <p class="loss-count">Lost: 0</p>
+  <p class="draw-count">Draw: 0</p>
+</div>
+<button class="reset-btn press-btn" onclick="resetScore();
+">Reset Game</button>
+  <!-- Footer section starts from here -->
+   <footer>
+    <p>@ 2025. All rights reserved to Me.</p>
+   </footer>
+   <script src="script.js"></script>
+</body>
+</html>

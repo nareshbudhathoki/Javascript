@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Local storage</title>
+</head>
+<body>
+  <h1>Local storage</h1>
+  <script>
+    let product = {
+      name: "Laptop",
+      price: 400,
+      brand: "hp",
+      color: "metallic",
+      rating:{
+        stars:4.5,
+        noOfReviews:100,
+      },
+    };
+    // localStorage.setItem("name","mobile");
+    // localStorage.setItem("brand","iphone");
+    // let item = localStorage.getItem("name");
+    // console.log(item);
+    localStorage.removeItem("brand");
+    localStorage.setItem("product", JSON.stringify(product));
+    let objeItem = localStorage.getItem("product");
+    console.log(objeItem);
+    let convertItem = JSON.parse(objeItem);
+    console.log(convertItem);
+    localStorage.clear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Object - References</title>
+</head>
+<body>
+  <h2>Object References</h2>
+  //comparing object with == and === operator is always false because both are reference type and they hold the address of the object in memory so address will always be different for different object.
+
+  <script>
+    let obj1 = {
+      name: "John",
+      age: 30,
+    };
+    let obj2 = {
+      name: "John",
+      age: 30,
+    };
+    console.log(obj1 == obj2); // false
+    console.log(obj1 === obj2); // false
+
+    let obj3 = obj1; // obj3 is referencing the same object as obj1
+    console.log(obj1 == obj3); // true
+    console.log(obj1 === obj3); // true
+
+    // Modifying the object through one reference affects the other reference
+    obj3.age = 31;
+    console.log(obj1.age); // 31
+    console.log(obj3.age); // 31  
+  </script>
+</body>
+</html>

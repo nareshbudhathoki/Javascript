@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoBoxing Object</title>
+</head>
+<body>
+  <h1>AutoBoxing Object in JavaScript</h1>
+  <p>In JavaScript, primitive values (like numbers, strings, and booleans) are not objects. However, when you try to access properties or methods on these primitive values, JavaScript automatically wraps them in their corresponding object types. This process is known as "autoboxing".</p>
+
+  <script>
+    let product ={
+      company: "Dell",
+      price: 45000,
+      'item-name': "Laptop",
+      feature:{
+        color: "black",
+        size: "15 inch",
+      },
+      displayDetails: function(){
+        console.log(`The product is ${this['item-name']} from ${this.company} and it costs ${this.price}`);
+      },
+    };
+    product.displayDetails();
+    console.log(product.feature.color);
+
+    //Autoboxing example
+    let strings = "Hello, World!";
+    console.log(strings.length); // Accessing length property
+    console.log(strings.toUpperCase()); // Calling toUpperCase method
+
+  </script>
+
+</body>
+</html>

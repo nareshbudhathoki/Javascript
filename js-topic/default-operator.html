@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Default Operator</title>
+</head>
+<body>
+  <h1>Default operator or ??</h1>
+  <p>The nullish coalescing operator (??) is a logical operator that returns its right-hand side operand when its left-hand side operand is null or undefined, and otherwise returns its left-hand side operand. It is useful for providing default values for potentially null or undefined variables.</p>
+  <h2>Example of default operator</h2>
+
+  <script>
+    let userColor = null;
+    let defaultColor = 'blue';
+    let currentColor = userColor ?? defaultColor;
+    console.log(currentColor); // Output: 'blue'
+    //In this example, userColor is null, so currentColor is assigned the value of defaultColor ('blue').
+
+    // Another example with a non-null userColor
+    userColor = 'red';
+    currentColor = userColor ?? defaultColor;
+    console.log(currentColor); // Output: 'red'
+    //Here, userColor is 'red', so currentColor is assigned the value of userColor.
+
+    // Example with both operands being null or undefined
+    userColor = null;
+    defaultColor = undefined;
+    currentColor = userColor ?? defaultColor;
+    console.log(currentColor); // Output: undefined
+    //why undefined? because both are nullish values
+
+    // Example 
+    let a = "blue";
+    let b = "red";
+    let result = a ?? b;
+    console.log(result);
+// expected output: "blue"
+  </script>
+</body>
+</html>

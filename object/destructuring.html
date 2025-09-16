@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destructering - Object</title>
+</head>
+<body>
+  <h2>Destructering of the Object</h2>
+  <script>
+    let product = {
+      company: "Dell",
+      price: 45000,
+      'item-name': "Laptop",
+      feature: {
+        color: "black",
+        size: "15 inch",
+      },
+      displayDetails: function () {
+        console.log(`The product is ${this['item-name']} from ${this.company} and it costs ${this.price}`);
+      },
+    };
+
+    // Destructuring the object
+    let {company, price} = product;
+    console.log(company);
+    //proprrty shorthand
+    let bookPrice = 33;
+    let book ={
+      name: "JavaScript",
+      bookPrice, //can use property shorthand when variable name and property name are same
+      writer: "John",
+      detail(){
+        console.log(`The book name is ${this.name} and it costs ${this.bookPrice}`);
+      }, //method shorthand
+    }
+    console.log(book.bookPrice);
+    book.detail();
+
+  </script>
+</body>
+</html>
